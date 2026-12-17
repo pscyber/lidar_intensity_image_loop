@@ -1,0 +1,11 @@
+# python 编译产物
+__pycache__/
+*.pyc
+*.pyo
+
+# 建好的地图库 (58 MB, 用 README 里的 build-db 命令 2.5 分钟即可重建)
+out/db/
+
+# 其它
+.DS_Store
+*.swp
